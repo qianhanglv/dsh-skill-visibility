@@ -56,5 +56,8 @@
   "homepage": "https://github.com/qianhanglv/dsh-skill-visibility#readme",
   "bugs": {
     "url": "https://github.com/qianhanglv/dsh-skill-visibility/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

@@ -46,7 +46,13 @@ Changing a new-session default affects sessions created afterwards. Existing ses
 
 ## Install
 
-Install this directory through DSH's Plugins page, or from a shell with the DSH CLI:
+From npm:
+
+```sh
+dsh plugin --profile web add @qianhanglv/dsh-skill-visibility
+```
+
+You can also install this directory through DSH's Plugins page, or from a shell with the DSH CLI:
 
 ```sh
 dsh plugin --profile web add /absolute/path/to/dsh-skill-visibility

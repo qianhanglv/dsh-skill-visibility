@@ -46,7 +46,13 @@ DeepSeek Harness（DSH）0.3.x 的按会话技能可见性管理。
 
 ## 安装
 
-推荐在 DSH 的「插件」页面添加这个目录；或者在已经配置好 DSH CLI 的终端里运行：
+已发布到 npm，可以通过下面的命令安装：
+
+```sh
+dsh plugin --profile web add @qianhanglv/dsh-skill-visibility
+```
+
+也可以在 DSH 的「插件」页面添加这个目录；或者在已经配置好 DSH CLI 的终端里运行：
 
 ```sh
 dsh plugin --profile web add /absolute/path/to/dsh-skill-visibility
