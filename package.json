@@ -1,0 +1,60 @@
+{
+  "name": "@qianhanglv/dsh-skill-visibility",
+  "version": "0.1.0",
+  "description": "Per-session skill visibility for DeepSeek Harness: a composer picker and plugin settings for choosing which skills the model can see.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "store.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "README.zh-CN.md",
+    "NOTICE",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3",
+    "node": ">=22.19.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skill",
+    "skills",
+    "visibility",
+    "session"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qianhanglv/dsh-skill-visibility.git"
+  },
+  "homepage": "https://github.com/qianhanglv/dsh-skill-visibility#readme",
+  "bugs": {
+    "url": "https://github.com/qianhanglv/dsh-skill-visibility/issues"
+  }
+}

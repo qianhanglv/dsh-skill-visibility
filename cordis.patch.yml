@@ -1,0 +1,7 @@
+# Inserts one Host row: it stores the managed-skill policy, attaches a
+# session-local skill provider to each live Agent, and serves the owner-only
+# JSON API used by the composer control and the plugin settings page.
+- insert:
+    - id: skill-visibility
+      name: '@qianhanglv/dsh-skill-visibility'
+      config: {}

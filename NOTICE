@@ -1,0 +1,12 @@
+DSH Skill Visibility
+
+Portions of the session-scoped skill-provider and catalog-discovery approach
+were adapted from these Apache-2.0 licensed community plugins:
+
+  - @caelaxie/dsh-skill-manager
+    https://github.com/caelaxie/dsh-skill-manager
+  - @awoodwhale/dsh-skill-mcp-manager
+    https://github.com/Awoodwhale/dsh-skill-mcp-manager
+
+Their Apache-2.0 license terms are the same terms included in this package's
+LICENSE file.

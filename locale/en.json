@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill visibility",
+    "description": "Choose which skills the model can see in each session. The Skills control in the composer lists only the skills managed by this plugin: checked skills stay in the model catalog, while unchecked skills are hidden from the model catalog and the skill tool. It never edits skill files or SKILL.md and never forces the model to use a skill. The plugin settings page selects which skills are managed and sets their new-session default to Visible or Hidden; unmanaged skills are unaffected. Each session keeps its own choices. Turning a skill off does not withdraw instructions already loaded into a conversation, and skills that allow user invocation can still be called explicitly with /skill-name."
+  }
+}
